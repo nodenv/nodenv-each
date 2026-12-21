@@ -27,10 +27,14 @@
     "start": "bin/nodenv-each",
     "test": "bats ${CI:+--tap} test",
     "posttest": "npm run lint",
-    "lint": "git ls-files bin */*.*sh | xargs shellcheck",
+    "lint": "git ls-files bin test */*.*sh | xargs shellcheck",
     "postversion": "git push --follow-tags"
   },
   "devDependencies": {
+    "bats": "1",
+    "bats-assert": "2",
+    "bats-mock": "1",
+    "bats-support": "^0.3.0",
     "shellcheck": "4"
   }
 }
