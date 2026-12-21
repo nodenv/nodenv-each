@@ -8,8 +8,7 @@ on:
 permissions: {}
 jobs:
   test:
-    uses: nodenv/.github/.github/workflows/test.yml@01e040ae4850b8e589e1300d71f8af1690000d6a # v7.0.9
-    with: { npm: false }
+    uses: nodenv/.github/.github/workflows/test.yml@95a49f0677874768f04dd5b47a8f4ff643682ff8 # v8.1.0
     permissions:
       contents: read
       packages: read
