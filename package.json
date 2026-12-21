@@ -27,7 +27,7 @@
     "start": "bin/nodenv-each",
     "test": "bats ${CI:+--tap} test",
     "posttest": "npm run lint",
-    "lint": "git ls-files bin */*.*sh | xargs shellcheck",
+    "lint": "git ls-files bin test */*.*sh | xargs shellcheck",
     "postversion": "git push --follow-tags"
   },
   "devDependencies": {
